@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.2.0/styles/github.min.css">
     <link rel="stylesheet" href="/css/style.css">
     <script src="/js/darkMode.js"></script>
+    <script src="/js/readingProgress.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.2.0/highlight.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
     <script>
@@ -31,6 +32,17 @@
                         <time datetime="<%= post.date %>"><%= post.date %></time>
                     </div>
                 </header>
+                <div class="reading-progress" aria-hidden="true">
+                    <div
+                        class="reading-progress__bar"
+                        data-reading-progress-bar
+                        role="progressbar"
+                        aria-label="Reading progress"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                        aria-valuenow="0"
+                    ></div>
+                </div>
                 <div class="post-content">
                     <%- post.content %>
                 </div>
